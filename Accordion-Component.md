@@ -11,3 +11,6 @@
 
 ### Examples
 
+```html
+<span>test</span>
+```
