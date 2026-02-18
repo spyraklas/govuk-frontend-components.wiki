@@ -35,5 +35,13 @@ Brief summary of what this component does and when to use it, aligned with GDS g
 ## Examples
 
 ```html
-<span>test</span>
+                <gds-accordion id="test-accordion" title="Test Accordion">
+                    <gds-accordion-section id="test-accordion-item" heading-caption="Section 1" summary-caption="Accordion section 1 summary" title="Test Accordion Section 1">
+                        <p>This is the content of the first accordion section.</p>
+                    </gds-accordion-section>
+                    <gds-accordion-section id="test-accordion-item-2" expanded="true" heading-caption="Section 2" summary-caption="Accordion section 2 summary" title="Test Accordion Section 2">
+                        <p>This is the content of the second accordion section.</p>
+                        <gds-button id="test-accordion-button" type="Button" title="Test Button">Test Button</gds-button>
+                    </gds-accordion-section>
+                </gds-accordion>
 ```
