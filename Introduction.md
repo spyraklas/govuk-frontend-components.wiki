@@ -30,7 +30,7 @@ A full set of TagHelpers that render HTML equivalent to the official GDS compone
 - Tabs, accordions and pagination  
 - Phase banners, breadcrumbs and more
 
-These components follow the markup patterns specified by the **GOV.UK Design System**, ensuring consistency and accessibility across services. [1](https://design-system.dwp.gov.uk/templates/cookies-page)
+These components follow the markup patterns specified by the **GOV.UK Design System**, ensuring consistency and accessibility across services.
 
 ---
 
