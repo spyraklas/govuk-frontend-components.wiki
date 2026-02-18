@@ -14,14 +14,14 @@ Brief summary of what this component does and when to use it, aligned with GDS g
 | gds-accordion              | Creates an Accordion body                   | 
 | gds-accordion-section      | Creates a section within the accordion body | 
 
-## Attributes for **<gds-accordion>**
+## Attributes for '<gds-accordion>'
 | Attribute Name   |  Description                     | Values            |
 |------------------|:--------------------------------:|-------------------|
 | id               | unique element identification    | Text              |
 | class            | additional stylesheet classes    | Text              |
 | title            | Description of the element       | Text              |
 
-## Attributes for **<gds-accordion-section>**
+## Attributes for '<gds-accordion-section>'
 | Attribute Name   |  Description                                         | Values            |
 |------------------|:----------------------------------------------------:|-------------------|
 | id               | Unique element identification                        | Text              |
