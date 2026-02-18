@@ -11,7 +11,7 @@ The **gds-accordion** and **gds-accordion-section** are used to generate the htm
 
 | Tag helpers                |  Description                                | 
 |----------------------------|---------------------------------------------|
-| gds-accordion              | Creates an Accordion body                   | 
+| gds-accordion              | Creates an accordion body                   | 
 | gds-accordion-section      | Creates a section within the accordion body | 
 
 ## Attributes for **gds-accordion**
