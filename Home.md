@@ -2,7 +2,7 @@
 # Welcome to the GOV.UK Frontend Components Wiki
 
 This wiki provides guidance for **software developers working on UK government digital services** who build web applications using **ASP.NET Core with Razor views**.  
-It documents the **C# TagHelper implementations** contained in the `govuk-frontend-components` repository and explains how they map to the official components in the **GOV.UK Design System**. For the latest examples, guidance and canonical documentation, always refer to the GOV.UK Design System website. [1](https://design-system.dwp.gov.uk/templates/cookies-page)
+It documents the **C# TagHelper implementations** contained in the `govuk-frontend-components` repository and explains how they map to the official components in the **GOV.UK Design System**. For the latest examples, guidance and canonical documentation, always refer to the GOV.UK Design System website.
 
 ---
 
