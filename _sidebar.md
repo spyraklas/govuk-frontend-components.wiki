@@ -1,4 +1,4 @@
-# Package Introduction
+# Nugget Package
 [[Package Setup]]
 
 # GDS Components
