@@ -11,9 +11,9 @@ The **gds-button** used to generate the html output of a GDS back link component
 
 | Tag helpers                |  Description                                | 
 |----------------------------|---------------------------------------------|
-| gds-back-link              | Creates a back link body                    | 
+| gds-button                 | Creates a button HTML body                  | 
 
-## Attributes for **gds-back-link**
+## Attributes for **gds-button**
 | Attribute Name   |  Description                                  | Values                   |
 |------------------|:---------------------------------------------:|--------------------------|
 | id               | unique element identification                 | Text                     |
