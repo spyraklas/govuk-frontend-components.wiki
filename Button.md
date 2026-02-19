@@ -1,9 +1,9 @@
-# Back Link Component
+# Button Component
 
 ## Purpose
-The **gds-back-link** used to generate the html output of a GDS back link component aligned with GDS guidance. 
+The **gds-button** used to generate the html output of a GDS back link component aligned with GDS guidance. 
 
-[Original component page](https://design-system.service.gov.uk/components/back-link/) 
+[Original component page](https://design-system.service.gov.uk/components/button/) 
 
 ---
 
