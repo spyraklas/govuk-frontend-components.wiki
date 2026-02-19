@@ -1,5 +1,7 @@
 # Nugget Package
 - [[Package Setup]]
+- [[Package Rebranding]]
+- [[Package Development]]
 
 # GDS Components
 - [[Accordion]]
