@@ -1,7 +1,7 @@
 # Button Component
 
 ## Purpose
-The **gds-button** used to generate the html output of a GDS button component aligned with GDS guidance. 
+The **gds-button** and **gds-button-group** tags are used to generate the html output of a GDS button and button group components aligned with GDS guidance. 
 
 [Original component page](https://design-system.service.gov.uk/components/button/) 
 
@@ -12,6 +12,7 @@ The **gds-button** used to generate the html output of a GDS button component al
 | Tag helpers                |  Description                                | 
 |----------------------------|---------------------------------------------|
 | gds-button                 | Creates a button HTML body                  | 
+| gds-button-group           | Creates a button group HTML b               | 
 
 ## Attributes for **gds-button**
 | Attribute Name   |  Description                                  | Values                   |
