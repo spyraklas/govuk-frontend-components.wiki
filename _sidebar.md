@@ -1,5 +1,5 @@
 # Nugget Package
-[[Package Setup]]
+- [[Package Setup]]
 
 # GDS Components
 - [[Accordion]]
