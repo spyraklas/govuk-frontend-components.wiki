@@ -1,6 +1,7 @@
+# Package Introduction
 [[Package Setup]]
 
-# Components
+# GDS Components
 - [[Accordion]]
 - [[Back-link]]
 - [[Breadcrumbs]]
