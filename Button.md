@@ -38,19 +38,19 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 ## Examples
 
 ```html
-<!- Group Button ->
+<!-- Group Button -->
 <gds-button-group id="test-button-group" title="a button group">
 	<gds-button id="submit-button" name="submit-button" button-type="Submit" title="Submit Button">Submit</gds-button>
 	<gds-button id="cancel-button" name="cancel-button" button-type="Button" button-style="Secondary" title="Cancel Button">Cancel</gds-button>
 </gds-button-group>
 
-<!- Button ->
+<!-- Button -->
 
-<!- Delete Button ->
+<!-- Delete Button -->
 
-<!- Link Start Button ->
+<!-- Link Start Button -->
 
-<!- Submit Button ->
+<!-- Submit Button -->
 
 
 <gds-group-button> id="link-test" invert-link="false" class="test-class" href="#" target="Self" title="Back Link">This is a back link</gds-back-link>
