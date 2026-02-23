@@ -14,6 +14,14 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 | gds-button                 | Creates a button HTML body                     | 
 | gds-button-group           | Creates a button group HTML body               | 
 
+## Attributes for **gds-button-group**
+| Attribute Name   |  Description                                  | Values                   |
+|------------------|:---------------------------------------------:|--------------------------|
+| id               | unique element identification                 | Text                     |
+| class            | additional stylesheet classes                 | Text                     |
+| title            | Description of the element                    | Text                     |
+
+
 ## Attributes for **gds-button**
 | Attribute Name   |  Description                                  | Values                   |
 |------------------|:---------------------------------------------:|--------------------------|
@@ -24,10 +32,26 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 | target           | target window                                 | Self, Blank, Parent, Top |
 | invert-link      | If the back link is with invert colours       | true or false            |
 
+
 ---
 
 ## Examples
 
 ```html
-<gds-back-link id="link-test" invert-link="false" class="test-class" href="#" target="Self" title="Back Link">This is a back link</gds-back-link>
+<!- Group Button ->
+<gds-button-group id="test-button-group" title="a button group">
+	<gds-button id="submit-button" name="submit-button" button-type="Submit" title="Submit Button">Submit</gds-button>
+	<gds-button id="cancel-button" name="cancel-button" button-type="Button" button-style="Secondary" title="Cancel Button">Cancel</gds-button>
+</gds-button-group>
+
+<!- Button ->
+
+<!- Delete Button ->
+
+<!- Link Start Button ->
+
+<!- Submit Button ->
+
+
+<gds-group-button> id="link-test" invert-link="false" class="test-class" href="#" target="Self" title="Back Link">This is a back link</gds-back-link>
 ```
