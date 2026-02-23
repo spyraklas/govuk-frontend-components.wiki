@@ -9,10 +9,10 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 
 ## C#.NET Tag Helpers
 
-| Tag helpers                |  Description                                | 
-|----------------------------|---------------------------------------------|
-| gds-button                 | Creates a button HTML body                  | 
-| gds-button-group           | Creates a button group HTML b               | 
+| Tag helpers                |  Description                                   | 
+|----------------------------|:----------------------------------------------:|
+| gds-button                 | Creates a button HTML body                     | 
+| gds-button-group           | Creates a button group HTML body               | 
 
 ## Attributes for **gds-button**
 | Attribute Name   |  Description                                  | Values                   |
