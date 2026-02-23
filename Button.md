@@ -23,15 +23,17 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 
 
 ## Attributes for **gds-button**
-| Attribute Name   |  Description                                  | Values                   |
-|------------------|:---------------------------------------------:|--------------------------|
-| id               | unique element identification                 | Text                     |
-| class            | additional stylesheet classes                 | Text                     |
-| title            | Description of the element                    | Text                     |
-| href             | target url                                    | Text                     |
-| target           | target window                                 | Self, Blank, Parent, Top |
-| invert-link      | If the back link is with invert colours       | true or false            |
-
+| Attribute Name   |  Description                                  | Values                                                |
+|----------------------|:---------------------------------------------:|-------------------------------------------------------|
+| id                   | unique element identification                 | Text                                                  |
+| name                 | form element identification                   | Text                                                  |
+| class                | additional stylesheet classes                 | Text                                                  |
+| title                | Description of the element                    | Text                                                  |
+| href                 | target url needed only if is type link button | Text                                                  |
+| target               | target window, needed for a link button only  | Self, Blank, Parent, Top                              |
+| button-type          | GDS button type                               | Submit, Button, Reset, Link                           |
+| button-style         | GDS button style                              | Primary, Start, Secondary, Warning, Inverse, Disabled |
+| prevent-double-click | prevent user from double click the button     | true or false                                         |
 
 ---
 
