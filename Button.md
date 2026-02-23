@@ -47,13 +47,12 @@ The **gds-button** and **gds-button-group** tags are used to generate the html o
 </gds-button-group>
 
 <!-- Button -->
-
-<!-- Delete Button -->
+<gds-button id="default-button" name="default-button" button-type="Button" button-style="Primary" title="Default Button">Default Button</gds-button>
 
 <!-- Link Start Button -->
+<gds-button id="link-button" href="#" target="Self" button-type="Link" button-style="Primary" title="Link Button">Link Button</gds-button>
 
 <!-- Submit Button -->
+<gds-button id="submit-button" name="submit-button" button-type="Submit" button-style="Primary" title="Submit Button">Submit button</gds-button>
 
-
-<gds-group-button> id="link-test" invert-link="false" class="test-class" href="#" target="Self" title="Back Link">This is a back link</gds-back-link>
 ```
