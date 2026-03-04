@@ -16,11 +16,16 @@ The **gds-checkboxes**, **gds-checkbox-item** and **gds-checkbox-divider** are u
 | gds-checkbox-divider       | Creates a checkbox divider within the checkboxes body | 
 
 ## Attributes for **gds-checkboxes**
-| Attribute Name   |  Description                     | Values            |
-|------------------|:--------------------------------:|-------------------|
-| id               | unique element identification    | Text              |
-| class            | additional stylesheet classes    | Text              |
-| title            | Description of the element       | Text              |
+| Attribute Name   |  Description                              | Values                          |
+|------------------|:-----------------------------------------:|---------------------------------|
+| id               | unique element identification             | Text                            |
+| class            | additional stylesheet classes             | Text                            |
+| caption          | caption label for the checkboxes group    | Text                            |
+| caption-size     | caption label size                        | ExtraLarge, Large, Medium, Small|
+| label-size       | caption label tag type                    | Label, H1, H2, H3, H4, H5, H6   |
+| hint             | hint description for the checkboxes group | Text                            |
+| hint-class       | hint additional stylesheet classes        | Text                            |
+| small            | smaller checkbox fonts                    | true or false                   |
 
 ## Attributes for **gds-checkbox-item**
 | Attribute Name   |  Description                                         | Values            |
