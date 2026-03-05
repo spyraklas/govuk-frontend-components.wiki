@@ -48,13 +48,22 @@ The **gds-checkboxes**, **gds-checkbox-item** and **gds-checkbox-divider** are u
 ## Examples
 
 ```html
-<gds-accordion id="test-accordion" class="accordion-test-class" title="Test Accordion">
-	<gds-accordion-section id="test-accordion-item" heading-caption="Section 1" summary-caption="Accordion section 1 summary" title="Test Accordion Section 1">
-		<p>This is the content of the first accordion section.</p>
-	</gds-accordion-section>
-	<gds-accordion-section id="test-accordion-item-2" expanded="true" heading-caption="Section 2" summary-caption="Accordion section 2 summary" title="Test Accordion Section 2">
-		<p>This is the content of the second accordion section.</p>
-		<gds-button id="test-accordion-button" type="Button" title="Test Button">Test Button</gds-button>
-	</gds-accordion-section>
-</gds-accordion>
+<gds-checkboxes id="CheckboxesTest" class="test-class" model-state="@ViewBag.ModelState" caption="Test Checkboxes Group" caption-size="Medium" label-type="Label" hint="Test Checkboxes Hint" hint-class="hint-test-class">
+
+	<gds-checkbox-item name="Checkbox1" class="checkbox-test-class" checked="@Model.Checkbox1" caption="Test checkbox 1" hint="hint for checkbox 1">
+		<p class="govuk-body">This is a contitional HTML content for checkbox 1</p>
+	</gds-checkbox-item>
+
+	<gds-checkbox-item name="Checkbox2" class="checkbox-test-class2" checked="@Model.Checkbox2" caption="Test checkbox 2" hint="hint for checkbox 2">
+		<p class="govuk-body">This is a contitional HTML content for checkbox 2</p><br />
+		<gds-button id="GoToButton" href="/Home/Button" target="Self" button-style="Primary" button-type="Link">Go to button page</gds-button>
+	</gds-checkbox-item>
+
+	<gds-checkbox-divider id="test-divider" class="test-class-divider">
+		<p class="govuk-body">or</p>
+	</gds-checkbox-divider>
+
+	<gds-checkbox-item name="Checkbox3" class="checkbox-test-class3" checked="@Model.Checkbox3" caption="Test checkbox 3" hint="hint for checkbox 3">
+	</gds-checkbox-item>
+</gds-checkboxes>
 ```
