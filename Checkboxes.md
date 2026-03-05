@@ -30,20 +30,18 @@ The **gds-checkboxes**, **gds-checkbox-item** and **gds-checkbox-divider** are u
 ## Attributes for **gds-checkbox-item**
 | Attribute Name   |  Description                                         | Values            |
 |------------------|:----------------------------------------------------:|-------------------|
-| id               | Unique element identification                        | Text              |
+| name             | form element identification                          | Text              |
 | class            | Additional stylesheet classes                        | Text              |
-| expanded         | If the section should be always expanded             | true or false     |
-| heading-caption  | The heading caption of the accordion section         | Text              |
-| summary-caption  | The summary caption of the accordion section         | Text              |
+| caption          | caption label for the checkbox                       | Text              |
+| hint             | hint description for the checkbox                    | Text              |
+| checked          | If checkbox is checked or not                        | true or false     |
+| disabled         | If checkbox is disabled or not                       | true or false     |
 
 ## Attributes for **gds-checkbox-divider**
 | Attribute Name   |  Description                                         | Values            |
 |------------------|:----------------------------------------------------:|-------------------|
-| name             | Unique element identification                        | Text              |
+| id               | Unique element identification                        | Text              |
 | class            | Additional stylesheet classes                        | Text              |
-| expanded         | If the section should be always expanded             | true or false     |
-| heading-caption  | The heading caption of the accordion section         | Text              |
-| summary-caption  | The summary caption of the accordion section         | Text              |
 
 ---
 
