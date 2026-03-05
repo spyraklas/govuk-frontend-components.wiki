@@ -39,7 +39,7 @@ The **gds-checkboxes**, **gds-checkbox-item** and **gds-checkbox-divider** are u
 ## Attributes for **gds-checkbox-divider**
 | Attribute Name   |  Description                                         | Values            |
 |------------------|:----------------------------------------------------:|-------------------|
-| id               | Unique element identification                        | Text              |
+| name             | Unique element identification                        | Text              |
 | class            | Additional stylesheet classes                        | Text              |
 | expanded         | If the section should be always expanded             | true or false     |
 | heading-caption  | The heading caption of the accordion section         | Text              |
